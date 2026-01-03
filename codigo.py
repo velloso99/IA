@@ -1,7 +1,7 @@
 from dotenv import load_dotenv
 import os
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage
-from langchain.chat_models import ChatOpenAI
+from langchain_openai import ChatOpenAI
 
 
 load_dotenv()
@@ -13,10 +13,10 @@ mensagens = [
     HumanMessage("Se inscrevam no canal para aprender Python")
 ]
 
-modelo = ChatOpenAI(model="gpt-3.5-turbo", temperature=0, openai_api_key=chave_api)
+modelo = ChatOpenAI(model="gpt-4o")
 
 modelo.invoke(mensagens)
-print('Resposata')
+print(Resposta)
 
 
 
